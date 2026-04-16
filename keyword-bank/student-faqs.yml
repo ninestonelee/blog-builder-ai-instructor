@@ -1,0 +1,117 @@
+# 수강생 FAQ 기반 키워드 — 실제 질문 패턴에서 추출
+# 수강생이 자주 묻는 질문을 블로그 콘텐츠로 전환하면 검색 유입 + 신뢰 구축 동시 달성
+category: student-faqs
+last_updated: 2026-04-16
+
+keywords:
+  - keyword: "AI 배우는데 코딩 필요한가요"
+    intent: how-to
+    funnel_stage: awareness
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "코딩 없이 AI 배우기"
+      - "AI 비전공자 학습법"
+      - "문과생 AI 입문"
+    last_used: null
+    course_link: null
+    notes: "수강생 가장 빈번한 질문"
+
+  - keyword: "ChatGPT vs Claude 차이"
+    intent: comparison
+    funnel_stage: comparison
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "ChatGPT Claude 비교"
+      - "어떤 AI를 쓸까"
+      - "AI 도구 선택 가이드"
+    last_used: null
+    course_link: null
+    notes: ""
+
+  - keyword: "프롬프트 잘 쓰는 법"
+    intent: how-to
+    funnel_stage: interest
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "프롬프트 작성법"
+      - "AI 프롬프트 팁"
+      - "좋은 프롬프트 예시"
+    last_used: null
+    course_link: null
+    notes: "실습 위주 콘텐츠로 강의 연결 용이"
+
+  - keyword: "AI 배우면 취업에 도움되나요"
+    intent: case-study
+    funnel_stage: awareness
+    priority: medium
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "AI 역량 취업"
+      - "AI 스킬 이력서"
+      - "AI 배워서 뭐하나"
+    last_used: null
+    course_link: null
+    notes: "과장 주의 — claim-verifier 필수"
+
+  - keyword: "AI 독학 vs 강의 수강"
+    intent: comparison
+    funnel_stage: comparison
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "AI 독학 가능한가"
+      - "AI 강의 필요한가"
+      - "AI 학습 로드맵"
+    last_used: null
+    course_link: null
+    notes: "강의 연결 핵심 콘텐츠"
+
+  - keyword: "AI 도구 너무 많은데 뭐부터"
+    intent: how-to
+    funnel_stage: awareness
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "AI 도구 추천 초보"
+      - "AI 입문 순서"
+      - "AI 학습 순서"
+    last_used: null
+    course_link: null
+    notes: ""
+
+  - keyword: "AI 배우는데 얼마나 걸리나요"
+    intent: how-to
+    funnel_stage: awareness
+    priority: medium
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "AI 학습 기간"
+      - "AI 역량 기르는 시간"
+      - "AI 기초 습득 기간"
+    last_used: null
+    course_link: null
+    notes: "기간 단정 금지 — claim-verifier 확인 필수"
+
+  - keyword: "회사에서 AI 쓰라는데 어디서부터"
+    intent: how-to
+    funnel_stage: awareness
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "직장인 AI 활용"
+      - "업무 AI 도입"
+      - "회사 AI 교육"
+    last_used: null
+    course_link: null
+    notes: "기업 강의 연결 가능"

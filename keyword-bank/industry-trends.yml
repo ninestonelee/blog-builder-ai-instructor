@@ -1,0 +1,117 @@
+# AI/교육 업계 트렌드 키워드
+# 시의성 있는 트렌드 키워드로 검색 유입 확보 + 전문가 포지셔닝
+category: industry-trends
+last_updated: 2026-04-16
+
+keywords:
+  - keyword: "AI 트렌드 2026"
+    intent: trend
+    funnel_stage: awareness
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "2026 AI 전망"
+      - "올해 AI 트렌드"
+      - "AI 산업 동향 2026"
+    last_used: null
+    course_link: null
+    notes: "분기별 업데이트 권장"
+
+  - keyword: "생성AI 교육"
+    intent: trend
+    funnel_stage: awareness
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "생성형 AI 교육 과정"
+      - "생성AI 배우기"
+      - "Generative AI 강의"
+    last_used: null
+    course_link: null
+    notes: ""
+
+  - keyword: "AI 리터러시"
+    intent: trend
+    funnel_stage: awareness
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "AI 리터러시란"
+      - "AI 리터러시 교육"
+      - "디지털 AI 리터러시"
+    last_used: null
+    course_link: null
+    notes: "기업 교육 연결 용이"
+
+  - keyword: "AI 에이전트"
+    intent: trend
+    funnel_stage: interest
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "AI 에이전트란"
+      - "AI 에이전트 만들기"
+      - "AI 에이전트 활용 사례"
+    last_used: null
+    course_link: null
+    notes: "2026 핵심 트렌드"
+
+  - keyword: "AI 자격증 트렌드"
+    intent: trend
+    funnel_stage: comparison
+    priority: medium
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "AI 자격증 종류 2026"
+      - "AI 관련 자격증"
+      - "AI 역량 인증"
+    last_used: null
+    course_link: null
+    notes: ""
+
+  - keyword: "MCP 서버"
+    intent: trend
+    funnel_stage: interest
+    priority: medium
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "MCP 서버란"
+      - "Claude MCP 연동"
+      - "AI 도구 연결"
+    last_used: null
+    course_link: null
+    notes: "기술 트렌드 — 중급 수강생 타겟"
+
+  - keyword: "AI 코딩 교육"
+    intent: trend
+    funnel_stage: interest
+    priority: medium
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "바이브코딩"
+      - "AI 코딩 도구"
+      - "Claude Code 활용"
+    last_used: null
+    course_link: null
+    notes: ""
+
+  - keyword: "직장인 AI 교육"
+    intent: trend
+    funnel_stage: awareness
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "직장인 AI 리스킬링"
+      - "직장인 AI 역량"
+      - "기업 AI 교육 프로그램"
+    last_used: null
+    course_link: null
+    notes: "기업 강의 연결 핵심"

@@ -1,0 +1,117 @@
+# AI 교육 카테고리 — 시드 키워드
+# /setup-domain 실행 시 여러분의 교육 분야에 맞게 커스터마이즈됩니다.
+category: ai-education
+last_updated: 2026-04-16
+
+keywords:
+  - keyword: "AI 강의 추천"
+    intent: comparison
+    funnel_stage: comparison
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "AI 강의 추천 2026"
+      - "AI 온라인 강의 비교"
+      - "초보자 AI 강의"
+    last_used: null
+    course_link: null
+    notes: ""
+
+  - keyword: "프롬프트 엔지니어링"
+    intent: how-to
+    funnel_stage: interest
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "프롬프트 엔지니어링 배우기"
+      - "프롬프트 잘 쓰는 법"
+      - "ChatGPT 프롬프트 템플릿"
+    last_used: null
+    course_link: null
+    notes: ""
+
+  - keyword: "ChatGPT 활용법"
+    intent: how-to
+    funnel_stage: interest
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "ChatGPT 업무 활용"
+      - "ChatGPT 초보 가이드"
+      - "ChatGPT 실무 활용 팁"
+    last_used: null
+    course_link: null
+    notes: ""
+
+  - keyword: "AI 자동화 강의"
+    intent: how-to
+    funnel_stage: comparison
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "업무 자동화 AI"
+      - "AI 자동화 툴 교육"
+      - "노코드 AI 자동화"
+    last_used: null
+    course_link: null
+    notes: ""
+
+  - keyword: "Claude 사용법"
+    intent: how-to
+    funnel_stage: interest
+    priority: medium
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "Claude vs ChatGPT"
+      - "Claude AI 가이드"
+      - "Claude 코딩 활용"
+    last_used: null
+    course_link: null
+    notes: ""
+
+  - keyword: "AI 자격증"
+    intent: comparison
+    funnel_stage: comparison
+    priority: medium
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "AI 자격증 종류"
+      - "AI 자격증 취득 방법"
+      - "2026 AI 자격증 추천"
+    last_used: null
+    course_link: null
+    notes: ""
+
+  - keyword: "생성AI 활용"
+    intent: how-to
+    funnel_stage: awareness
+    priority: high
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "생성AI 실무 적용"
+      - "생성AI 도구 비교"
+      - "생성AI 교육 커리큘럼"
+    last_used: null
+    course_link: null
+    notes: ""
+
+  - keyword: "AI 부업"
+    intent: how-to
+    funnel_stage: interest
+    priority: medium
+    competition: unknown
+    suggested_pattern: 3
+    longtails:
+      - "AI로 부업하기"
+      - "AI 활용 수익화"
+      - "AI 프리랜서 시작"
+    last_used: null
+    course_link: null
+    notes: ""
