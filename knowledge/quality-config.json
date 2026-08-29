@@ -1,0 +1,9 @@
+{
+  "_comment": "AI 강사용 — 원본 7항목 + 학습목표/TAKEAWAY/COURSE_LINK 존재 확인. CLAUDE.md STEP 4와 일치.",
+  "minChars": 1500,
+  "keyword": { "min": 5, "max": 12 },
+  "imageMarkerMin": 3,
+  "maxEndingRun": 3,
+  "maxConjunctionRatio": 5,
+  "checks": ["charCount","keyword","endingRepeat","imageMarker","externalLink","bannedWords","conjunctionRatio","learningObjective","takeaway","courseLink"]
+}
